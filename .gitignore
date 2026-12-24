@@ -1,0 +1,24 @@
+# 環境變數與金鑰憑證（嚴禁入庫）
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*credentials*.json
+*secret*
+*token*
+
+# 作業系統與 Google Drive 同步暫存檔
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# 編輯器與執行環境暫存
+.vscode/
+.idea/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+tmp/
+temp/
