@@ -28,3 +28,8 @@
 
 - 請勿將任何 `GEMINI_API_KEY`、`.env` 或帳單憑證寫入本儲存庫。
 - 使用 `Gemini 4 Live` 結束測試後，請確認已中斷串流（Disconnect），並建議於 Google Cloud Billing 設定每月小額預算快訊提醒。
+
+## 本機工作區與 Obsidian
+
+- 本機工作區：`I:\我的雲端硬碟\3AI_os_2026-12-27\Google AI Studio 2026-12-24`。
+- Obsidian 主庫內相對路徑：`專案/Google AI Studio 2026-12-24/專案工作流程.md`。

@@ -1,8 +1,8 @@
 # 專案交接紀錄（Handoff）
 
-- **最後更新時間**：2026-12-24 10:43（UTC+8）
-- **更新電腦**：`M4690GWAPC2F`
-- **Push 狀態**：已推送至公開 GitHub（`https://github.com/eduworksmart-boop/google-ai-studio-2026-12-24`，分支 `main`）
+- **最後更新時間**：2026-12-31 10:55（UTC+8）
+- **更新電腦**：本次 H → I 工作區移轉的電腦（先前 2026-12-24 由 M4690GWAPC2F 更新）
+- **前次 GitHub 同步（2026-12-24）**：已推送至公開 GitHub（`https://github.com/eduworksmart-boop/google-ai-studio-2026-12-24`，分支 `main`）
 
 ---
 
@@ -34,3 +34,10 @@
 
 - 目前無阻礙。
 - **重要提醒**：`Gemini 4 Live` 為按量計費（Pay-as-you-go），每次語音或螢幕分享實測完畢務必確認已按下停止／中斷串流；分享螢幕時優先選擇「單一瀏覽器分頁」以保護桌面通知與個人隱私。
+
+## 2026-12-31｜工作區移轉
+
+- 現行工作區：`I:\我的雲端硬碟\3AI_os_2026-12-27\Google AI Studio 2026-12-24`。H 槽原始資料完整保留。
+- Obsidian 主庫的專案駕駛艙：`專案/Google AI Studio 2026-12-24/專案工作流程.md`；每日紀錄位於同專案的 `每日紀錄/`（本機主庫 I 槽）。2026-12-24 的 H 槽路徑保留為當時歷史紀錄。
+- 已逐檔複製並驗證 37 份專案與 Git 檔案。移轉前本機 main、origin/main 和 GitHub 遠端 main 均為 e3cfd76；新工作區的 git fsck --full 通過。
+- 本次只調整工作區及 Obsidian 路徑，既有四階段學習目標與下一步待辦保持原樣。公開 GitHub 的 commit/push 依 AGENTS.md 取得使用者確認後執行。
